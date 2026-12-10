@@ -172,13 +172,7 @@
 //   );
 // }
 
-import {
-  Github,
-  Linkedin,
-  ExternalLink,
-  Terminal as TerminalIcon,
-  Download,
-} from "lucide-react";
+import { Github, Linkedin, ExternalLink, Terminal as TerminalIcon, Download } from "lucide-react";
 import { Button } from "./ui/Button";
 import { Badge } from "./ui/Badge";
 import { useEngineeringMode } from "@/lib/engineering-mode";
@@ -205,10 +199,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
       style={{ background: "var(--gradient-glow)" }}
     >
       {/* Decorative background */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 scanlines"
-      />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 scanlines" />
 
       <div
         aria-hidden="true"
@@ -258,10 +249,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
           {/* Introduction */}
           <div className="min-w-0 text-center min-[360px]:text-left">
             <div className="mb-3 flex flex-wrap items-center justify-center gap-2 text-overline uppercase text-muted-foreground min-[360px]:justify-start sm:mb-5 lg:justify-start">
-              <span
-                aria-hidden="true"
-                className="h-2 w-2 shrink-0 rounded-full bg-primary"
-              />
+              <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-primary" />
               <span>Software Engineering · Nairobi, Kenya</span>
             </div>
 
@@ -281,10 +269,9 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
             </p>
 
             <p className="mx-auto mt-4 max-w-prose text-body-lg text-muted-foreground min-[360px]:mx-0 sm:mt-6 lg:mx-0">
-              I build thoughtful, responsive web experiences with a focus on
-              clean interfaces, maintainable code, and practical solutions.
-              I'm growing my engineering skills by building real projects,
-              including{" "}
+              I build thoughtful, responsive web experiences with a focus on clean interfaces,
+              maintainable code, and practical solutions. I'm growing my engineering skills by
+              building real projects, including{" "}
               <a
                 href="https://xentrotechnologies.co.ke"
                 target="_blank"
