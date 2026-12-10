@@ -3,11 +3,12 @@ import { Palette } from "lucide-react";
 
 /** Cycles the primary accent (hue) — persisted in localStorage. */
 const PALETTES = [
-  { name: "cyan", primary: "oklch(0.82 0.16 200)", accent: "oklch(0.65 0.22 300)" },
+  { name: "yellow", primary: "oklch(0.88 0.18 95)", accent: "oklch(0.78 0.18 75)" },
   { name: "emerald", primary: "oklch(0.80 0.18 160)", accent: "oklch(0.70 0.20 200)" },
   { name: "rose", primary: "oklch(0.75 0.22 15)", accent: "oklch(0.70 0.22 320)" },
   { name: "amber", primary: "oklch(0.82 0.18 75)", accent: "oklch(0.70 0.22 30)" },
   { name: "violet", primary: "oklch(0.70 0.22 295)", accent: "oklch(0.82 0.16 200)" },
+  { name: "cyan", primary: "oklch(0.82 0.16 200)", accent: "oklch(0.65 0.22 300)" },
 ];
 
 function apply(i: number) {

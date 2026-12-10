@@ -33,7 +33,7 @@ export const Route = createRootRouteWithContext<{
       { title: SITE_TITLE },
       { name: "description", content: SITE_DESCRIPTION },
       { name: "author", content: "Kipkirui John" },
-      { name: "theme-color", content: "#0E9C6B" },
+      { name: "theme-color", content: "#E6C229" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/` },
       { property: "og:title", content: SITE_TITLE },
