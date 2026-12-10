@@ -126,10 +126,11 @@ export function Nav({ onOpenTerminal }: { onOpenTerminal: () => void }) {
             <a
               href="#hero"
               aria-current={active === "hero" ? "location" : undefined}
-              className={`relative whitespace-nowrap rounded-lg px-3 py-3 font-mono text-sm transition-standard xl:px-4 ${active === "hero"
+              className={`relative whitespace-nowrap rounded-lg px-3 py-3 font-mono text-sm transition-standard xl:px-4 ${
+                active === "hero"
                   ? "bg-primary/10 font-semibold text-primary"
                   : "text-muted-foreground hover:bg-card hover:text-foreground"
-                }`}
+              }`}
             >
               Home
               {active === "hero" && (
@@ -145,10 +146,11 @@ export function Nav({ onOpenTerminal }: { onOpenTerminal: () => void }) {
                   key={item.h}
                   href={item.h}
                   aria-current={isActive ? "location" : undefined}
-                  className={`relative whitespace-nowrap rounded-lg px-3 py-3 font-mono text-sm transition-standard xl:px-4 ${isActive
+                  className={`relative whitespace-nowrap rounded-lg px-3 py-3 font-mono text-sm transition-standard xl:px-4 ${
+                    isActive
                       ? "bg-primary/10 font-semibold text-primary"
                       : "text-muted-foreground hover:bg-card hover:text-foreground"
-                    }`}
+                  }`}
                 >
                   {item.l}
 
@@ -234,10 +236,11 @@ export function Nav({ onOpenTerminal }: { onOpenTerminal: () => void }) {
                           href={item.h}
                           onClick={() => setMobileOpen(false)}
                           aria-current={isActive ? "location" : undefined}
-                          className={`flex min-h-12 items-center gap-3 rounded-xl border px-4 py-3 font-mono text-sm transition-standard ${isActive
+                          className={`flex min-h-12 items-center gap-3 rounded-xl border px-4 py-3 font-mono text-sm transition-standard ${
+                            isActive
                               ? "border-primary/20 bg-primary/10 font-semibold text-primary"
                               : "border-transparent text-muted-foreground hover:border-border hover:bg-card hover:text-foreground"
-                            }`}
+                          }`}
                         >
                           <span className="text-primary/60">~/</span>
                           <span className="flex-1">{item.l}</span>
