@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import {
-  ArrowUpRight,
   Command,
   CornerDownLeft,
   Maximize2,
@@ -149,7 +148,7 @@ const INITIAL_LINES: Line[] = [
   },
 ];
 
-function getOutput(command: string): Line[] {
+function getOutput(command: string, onOpenUrl: (url: string) => void): Line[] {
   const [name, ...args] = command.trim().toLowerCase().split(/\s+/);
   const argument = args.join(" ");
 
@@ -177,6 +176,7 @@ function getOutput(command: string): Line[] {
     };
 
     if (destinations[argument]) {
+      onOpenUrl(destinations[argument]);
       return [
         {
           kind: "sys",
@@ -211,7 +211,15 @@ function getOutput(command: string): Line[] {
   ];
 }
 
-export function Terminal({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function Terminal({
+  open,
+  onClose,
+  onOpenUrl,
+}: {
+  open: boolean;
+  onClose: () => void;
+  onOpenUrl: (url: string) => void;
+}) {
   const [history, setHistory] = useState<Line[]>(INITIAL_LINES);
   const [input, setInput] = useState("");
   const [commandHistory, setCommandHistory] = useState<string[]>([]);
@@ -268,7 +276,7 @@ export function Terminal({ open, onClose }: { open: boolean; onClose: () => void
       return;
     }
 
-    const output = getOutput(command);
+    const output = getOutput(command, onOpenUrl);
     setHistory([...nextHistory, ...output]);
   };
 
