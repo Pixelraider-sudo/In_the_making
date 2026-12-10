@@ -4,16 +4,16 @@ import { useEffect, useState } from "react";
  * Premium portfolio boot sequence.
  *
  * Timing:
- * - Minimum display: 1800ms, so the brand animation has room to breathe.
- * - Readiness cap: 2200ms, so delayed fonts never hold visitors hostage.
+ * - Minimum display: 750ms, so the brand animation has time to register.
+ * - Readiness cap: 1000ms, so delayed fonts never hold visitors hostage.
  * - Fade: 280ms, overlapping the page reveal.
  *
  * Reduced-motion preferences are respected.
  * React StrictMode's development effect replay is supported.
  */
 
-const READY_FLOOR_MS = 2800;
-const READY_CAP_MS = 3200;
+const READY_FLOOR_MS = 750;
+const READY_CAP_MS = 1000;
 const FADE_MS = 280;
 
 const STAGES = [
