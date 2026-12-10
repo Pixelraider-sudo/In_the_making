@@ -304,62 +304,59 @@ export function GitHubStats() {
                   <span className="text-xs text-muted-foreground">Sorted by recent updates</span>
                 </div>
 
-                {repos.length > 0 ? (
+                {activeRepos.length > 0 ? (
                   <ul className="grid gap-3 sm:grid-cols-2">
-                    {repos
-                      .filter((repo) => !repo.archived)
-                      .slice(0, 6)
-                      .map((repo) => (
-                        <li key={repo.id}>
-                          <a
-                            href={repo.html_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="group flex h-full min-w-0 flex-col rounded-xl border border-border bg-background/60 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-                          >
-                            <div className="flex items-start justify-between gap-3">
-                              <div className="flex min-w-0 items-center gap-2.5">
-                                <Code2 className="h-4 w-4 shrink-0 text-primary" />
-                                <span className="truncate font-mono text-sm font-medium transition-colors group-hover:text-primary">
-                                  {repo.name}
-                                </span>
-                              </div>
-
-                              <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
+                    {activeRepos.slice(0, 6).map((repo) => (
+                      <li key={repo.id}>
+                        <a
+                          href={repo.html_url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group flex h-full min-w-0 flex-col rounded-xl border border-border bg-background/60 p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/[0.04] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                        >
+                          <div className="flex items-start justify-between gap-3">
+                            <div className="flex min-w-0 items-center gap-2.5">
+                              <Code2 className="h-4 w-4 shrink-0 text-primary" />
+                              <span className="truncate font-mono text-sm font-medium transition-colors group-hover:text-primary">
+                                {repo.name}
+                              </span>
                             </div>
 
-                            <p className="mt-3 min-h-[2.5rem] text-xs leading-5 text-muted-foreground">
-                              {repo.description ||
-                                "An ongoing project in my software engineering journey."}
-                            </p>
+                            <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary" />
+                          </div>
 
-                            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border/70 pt-3 text-[11px] text-muted-foreground">
-                              {repo.language && (
-                                <span className="inline-flex items-center gap-1.5">
-                                  <span className="h-2 w-2 rounded-full bg-primary/80" />
-                                  {repo.language}
-                                </span>
-                              )}
+                          <p className="mt-3 min-h-[2.5rem] text-xs leading-5 text-muted-foreground">
+                            {repo.description ||
+                              "An ongoing project in my software engineering journey."}
+                          </p>
 
-                              <span className="inline-flex items-center gap-1">
-                                <Star className="h-3.5 w-3.5" />
-                                {repo.stargazers_count}
+                          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border/70 pt-3 text-[11px] text-muted-foreground">
+                            {repo.language && (
+                              <span className="inline-flex items-center gap-1.5">
+                                <span className="h-2 w-2 rounded-full bg-primary/80" />
+                                {repo.language}
                               </span>
+                            )}
 
-                              <span className="inline-flex items-center gap-1">
-                                <GitFork className="h-3.5 w-3.5" />
-                                {repo.forks_count}
+                            <span className="inline-flex items-center gap-1">
+                              <Star className="h-3.5 w-3.5" />
+                              {repo.stargazers_count}
+                            </span>
+
+                            <span className="inline-flex items-center gap-1">
+                              <GitFork className="h-3.5 w-3.5" />
+                              {repo.forks_count}
+                            </span>
+
+                            {repo.fork && (
+                              <span className="rounded border border-border px-1.5 py-0.5">
+                                Fork
                               </span>
-
-                              {repo.fork && (
-                                <span className="rounded border border-border px-1.5 py-0.5">
-                                  Fork
-                                </span>
-                              )}
-                            </div>
-                          </a>
-                        </li>
-                      ))}
+                            )}
+                          </div>
+                        </a>
+                      </li>
+                    ))}
                   </ul>
                 ) : (
                   <p className="rounded-xl border border-border p-5 text-sm text-muted-foreground">
