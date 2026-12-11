@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { render, screen, fireEvent } from "@testing-library/react";
-import { EngineeringModeProvider, useEngineeringMode } from "../src/lib/engineering-mode";
+import { EngineeringModeProvider } from "../src/lib/engineering-mode";
+import { useEngineeringMode } from "../src/lib/engineering-mode-context";
 
 const STORAGE_KEY = "pf-engineering-mode";
 
