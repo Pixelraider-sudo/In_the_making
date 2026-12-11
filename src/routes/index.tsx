@@ -10,7 +10,8 @@ import { Footer } from "@/components/pixelforge/Footer";
 import { PageLoader } from "@/components/pixelforge/PageLoader";
 import { GitHubStats } from "@/components/pixelforge/GitHubStats";
 import { Terminal } from "@/components/pixelforge/Terminal";
-import { EngineeringModeProvider, useEngineeringMode } from "@/lib/engineering-mode";
+import { EngineeringModeProvider } from "@/lib/engineering-mode";
+import { useEngineeringMode } from "@/lib/engineering-mode-context";
 
 export const Route = createFileRoute("/")({
   head: () => ({

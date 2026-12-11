@@ -1,4 +1,5 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
+import { EngineeringModeContext } from "./engineering-mode-context";
 
 /**
  * Engineering Mode — a visitor-facing toggle (default OFF) that gates the
@@ -18,13 +19,6 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from "
  */
 
 const STORAGE_KEY = "pf-engineering-mode";
-
-type EngineeringModeContextValue = {
-  enabled: boolean;
-  toggle: () => void;
-};
-
-const EngineeringModeContext = createContext<EngineeringModeContextValue | null>(null);
 
 export function EngineeringModeProvider({ children }: { children: ReactNode }) {
   const [enabled, setEnabled] = useState(false);
@@ -47,12 +41,4 @@ export function EngineeringModeProvider({ children }: { children: ReactNode }) {
       {children}
     </EngineeringModeContext.Provider>
   );
-}
-
-export function useEngineeringMode() {
-  const ctx = useContext(EngineeringModeContext);
-  if (!ctx) {
-    throw new Error("useEngineeringMode must be used within an EngineeringModeProvider");
-  }
-  return ctx;
 }

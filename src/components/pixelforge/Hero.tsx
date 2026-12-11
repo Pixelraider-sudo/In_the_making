@@ -175,7 +175,7 @@
 import { Github, Linkedin, ExternalLink, Terminal as TerminalIcon, Download } from "lucide-react";
 import { Button } from "./ui/Button";
 import { Badge } from "./ui/Badge";
-import { useEngineeringMode } from "@/lib/engineering-mode";
+import { useEngineeringMode } from "@/lib/engineering-mode-context";
 
 const SKILLS = [
   "React",
