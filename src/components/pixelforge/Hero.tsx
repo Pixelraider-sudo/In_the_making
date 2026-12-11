@@ -212,10 +212,10 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
       />
 
       <div className="relative mx-auto w-full max-w-6xl px-4 pb-12 pt-24 sm:px-6 sm:py-20 lg:py-28">
-        <div className="grid grid-cols-1 items-start gap-6 min-[360px]:grid-cols-[96px_minmax(0,1fr)] min-[360px]:gap-4 sm:grid-cols-[160px_minmax(0,1fr)] sm:gap-9 lg:grid-cols-[176px_minmax(0,1fr)] lg:gap-12 xl:gap-16">
+        <div className="grid grid-cols-1 items-start gap-6 min-[520px]:grid-cols-[96px_minmax(0,1fr)] min-[520px]:gap-4 sm:grid-cols-[160px_minmax(0,1fr)] sm:gap-9 lg:grid-cols-[176px_minmax(0,1fr)] lg:gap-12 xl:gap-16">
           {/* Profile */}
           <div className="flex min-w-0 flex-col items-center gap-3 lg:items-start">
-            <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border-2 border-primary/50 shadow-[var(--shadow-glow)] min-[360px]:h-24 min-[360px]:w-24 sm:h-40 sm:w-40 lg:h-44 lg:w-44">
+            <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-full border-2 border-primary/50 shadow-[var(--shadow-glow)] min-[520px]:h-24 min-[520px]:w-24 sm:h-40 sm:w-40 lg:h-44 lg:w-44">
               <img
                 src="/profile.jpg"
                 alt="Portrait of Kipkirui John"
@@ -247,19 +247,21 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
           </div>
 
           {/* Introduction */}
-          <div className="min-w-0 text-center min-[360px]:text-left">
-            <div className="mb-3 flex flex-wrap items-center justify-center gap-2 text-overline uppercase text-muted-foreground min-[360px]:justify-start sm:mb-5 lg:justify-start">
+          <div className="min-w-0 text-center min-[520px]:text-left">
+            <div className="mb-3 flex flex-wrap items-center justify-center gap-2 text-overline uppercase text-muted-foreground min-[520px]:justify-start sm:mb-5 lg:justify-start">
               <span aria-hidden="true" className="h-2 w-2 shrink-0 rounded-full bg-primary" />
-              <span>Software Engineering · Nairobi, Kenya</span>
+              <span className="min-w-0 max-w-full break-words text-center min-[520px]:text-left">
+                Software Engineering · Nairobi, Kenya
+              </span>
             </div>
 
             <h1
               id="hero-title"
-              className="font-[Space_Grotesk] text-[clamp(2.125rem,8vw,3rem)] leading-[1.05] tracking-tight min-[360px]:text-[clamp(1.75rem,7.5vw,2.4rem)] sm:text-[clamp(2.5rem,5.2vw,4.5rem)]"
+              className="font-[Space_Grotesk] text-[clamp(2.125rem,8vw,3rem)] leading-[1.05] tracking-tight min-[520px]:text-[clamp(1.75rem,7.5vw,2.4rem)] sm:text-[clamp(2.5rem,5.2vw,4.5rem)]"
             >
               Kipkirui <span className="text-gradient-forge">John</span>
               <br />
-              <span className="text-[clamp(1.45rem,6.2vw,2.4rem)] text-foreground/80 min-[360px]:text-[clamp(1.2rem,5vw,1.8rem)] sm:text-[clamp(1.8rem,3.7vw,3.25rem)]">
+              <span className="text-[clamp(1.45rem,6.2vw,2.4rem)] text-foreground/80 min-[520px]:text-[clamp(1.2rem,5vw,1.8rem)] sm:text-[clamp(1.8rem,3.7vw,3.25rem)]">
                 Software Engineer
               </span>
             </h1>
@@ -268,7 +270,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
               Frontend Development · React · TypeScript · Next.js
             </p>
 
-            <p className="mx-auto mt-4 max-w-prose text-body-lg text-muted-foreground min-[360px]:mx-0 sm:mt-6 lg:mx-0">
+            <p className="mx-auto mt-4 max-w-prose text-body-lg text-muted-foreground min-[520px]:mx-0 sm:mt-6 lg:mx-0">
               I build thoughtful, responsive web experiences with a focus on clean interfaces,
               maintainable code, and practical solutions. I'm growing my engineering skills by
               building real projects, including{" "}
@@ -284,7 +286,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
             </p>
 
             {/* Primary actions */}
-            <div className="mt-6 flex flex-wrap items-center justify-center gap-3 min-[360px]:justify-start sm:mt-8 lg:justify-start">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3 min-[520px]:justify-start sm:mt-8 lg:justify-start">
               <Button href="#projects" variant="primary">
                 Explore my work
                 <ExternalLink
@@ -310,7 +312,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
             </div>
 
             {/* Professional profiles */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-3 min-[360px]:justify-start sm:mt-5 lg:justify-start">
+            <div className="mt-4 flex flex-wrap items-center justify-center gap-3 min-[520px]:justify-start sm:mt-5 lg:justify-start">
               <Button
                 href="https://github.com/Pixelraider-sudo"
                 target="_blank"
@@ -347,7 +349,7 @@ export function Hero({ onOpenTerminal }: { onOpenTerminal: () => void }) {
                 Technologies I work with
               </p>
 
-              <div className="flex flex-wrap justify-center gap-2 min-[360px]:justify-start lg:justify-start">
+              <div className="flex flex-wrap justify-center gap-2 min-[520px]:justify-start lg:justify-start">
                 {SKILLS.map((skill) => (
                   <Badge key={skill} variant="tag" size="sm">
                     {skill}
